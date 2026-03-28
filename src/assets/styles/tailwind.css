@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Kumbh+Sans:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+div {
+  scrollbar-width: none;
+  -ms-overflow-style: none; 
+}
+
+div::-webkit-scrollbar {
+  display: none;
+}
+
+/* Table Styles */
+
+.custom-table .p-datatable-thead > tr > th,
+.custom-table .p-datatable-tbody > tr > td {
+  padding: 0.5rem 0.5rem;
+}
+
+.p-datatable .custom-header th {
+  background-color: #4b5563;
+  color: white;
+}
+
+/* Custom style for PrimeReact table header */
+.custom-table .p-datatable-thead > tr > th {
+  background-color: #f1f5f9; /* Example: light gray */
+  color: #111827; /* Example: text color */
+  font-weight: 600;
+}
+
+
+/* Swal Popup Styles */
+.swal2-popup.teal-theme {
+  /* You can set a background for the popup itself if needed */
+  /* background-color: #f0fdfa; */ /* Example: Light teal background */
+}
+
+/* Title text */
+.swal2-popup.teal-theme .swal2-title {
+  color: #0d9488; /* Teal-600 */
+}
+
+/* Content text */
+.swal2-popup.teal-theme .swal2-html-container {
+  color: #0f766e; /* Teal-700 or a slightly darker/lighter shade for readability */
+}
+
+/* Confirm Button */
+.swal2-popup.teal-theme .swal2-confirm {
+  background-color: #0d9488 !important; /* Teal-600 background */
+  color: white !important; /* White text for good contrast on teal button */
+  border-color: #0d9488 !important;
+}
+.swal2-popup.teal-theme .swal2-confirm:hover {
+  background-color: #0f766e !important; /* Teal-700 for hover */
+  border-color: #0f766e !important;
+}
+.swal2-popup.teal-theme .swal2-confirm:focus {
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.5) !important; /* Teal focus ring */
+}
+
+/* Cancel Button (Optional - styled with teal accents) */
+.swal2-popup.teal-theme .swal2-cancel {
+  background-color: #f0fdfa !important; /* Very light teal or white */
+  color: #0d9488 !important; /* Teal-600 text */
+  border: 1px solid #99f6e4 !important; /* Teal-200 border */
+}
+.swal2-popup.teal-theme .swal2-cancel:hover {
+  background-color: #ccfbf1 !important; /* Teal-100 for hover */
+  border-color: #5eead4 !important; /* Teal-300 for hover */
+}
+.swal2-popup.teal-theme .swal2-cancel:focus {
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.3) !important; /* Lighter teal focus ring */
+}
+
+/* Icons (Optional - making them teal-themed) */
+.swal2-popup.teal-theme .swal2-icon.swal2-warning {
+   border-color: #5eead4; /* Teal-300 */
+   color: #14b8a6;      /* Teal-500 */
+}
+.swal2-popup.teal-theme .swal2-icon.swal2-success .swal2-success-line-tip,
+.swal2-popup.teal-theme .swal2-icon.swal2-success .swal2-success-line-long {
+  background-color: #0d9488 !important; /* Teal-600 */
+}
+.swal2-popup.teal-theme .swal2-icon.swal2-success .swal2-success-ring {
+  border-color: #0d9488 !important; /* Teal-600 */
+}
+.swal2-popup.teal-theme .swal2-icon.swal2-error {
+  border-color: #0d9488 !important; /* Teal-600 for error icon border */
+}
+.swal2-popup.teal-theme .swal2-icon.swal2-error [class^=swal2-x-mark-line] {
+  background-color: #0d9488 !important; /* Teal-600 for error icon lines */
+}
